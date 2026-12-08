@@ -12,7 +12,7 @@ export function parseCoords(raw) {
   let s = raw.trim();
   if (!s) return null;
 
-  // strip google maps @ prefix or "loc:" prefix
+  // strip google maps @ prefix or "loc:" prefix (any leading run of @, l, o, c, :)
   s = s.replace(/^[@loc:]+/, '');
 
   // strip trailing zoom levels like ,15z or /data=...
